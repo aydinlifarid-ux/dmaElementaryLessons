@@ -10,8 +10,10 @@ public class Main {
 //        int month = CustomUtils.inputNumInt();
 //        Lesson1.getMonthName(month);
 //        Lesson1.getSeasonName(month);
-//        System.out.println(month + " - " + Lesson1.getMonthName(month) + " " + Lesson1.getSeasonName(month));
+//        Lesson1.getCountOfDays(month);
+//        System.out.println(month + " - " + Lesson1.getMonthName(month) + " " + Lesson1.getCountOfDays(month) + " " + Lesson1.getSeasonName(month));
 
+//        Task 4: İstifadəçi bir hərf daxil edir. switch ilə onun qalın sait, incə sait və ya sait deyil olduğunu müəyyən edin.
 //        System.out.println("Enter vowel : ");
 //        char ch = CustomUtils.inputChar();
 //        Lesson1.getVowels(ch);
