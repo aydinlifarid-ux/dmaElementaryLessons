@@ -20,8 +20,12 @@ public class Main2 {
 //        Lesson2.mathPower();
 
 //        *İstifadəçidən n inputu alınsın və n! hesablansın
-//        System.out.println("Enter a number: ");
-//        int number = CustomUtils.inputNumInt();
-//        System.out.println(Lesson2.factorial(number));
+        System.out.println("Enter a number: ");
+        int number = CustomUtils.inputNumInt();
+        if (number < 0) {
+            System.out.println("Please enter a positive number!");
+        } else {
+            System.out.println(Lesson2.factorial(number));
+        }
     }
 }
