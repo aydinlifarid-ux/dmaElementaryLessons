@@ -1,3 +1,7 @@
+package lesson1;
+
+import utils.CustomUtils;
+
 public class Lesson1 {
     public static void mathOp() {
         System.out.println("Enter first number : ");

@@ -1,4 +1,6 @@
-public class Main {
+package lesson1;
+
+public class Main1 {
     public static void main(String[] args) {
         //Task1: İstifadəçidən iki ədəd və bir əməliyyat (+, -, *, /) götürün. switch ilə nəticəni hesablayin.
 //        Lesson1.mathOp();
