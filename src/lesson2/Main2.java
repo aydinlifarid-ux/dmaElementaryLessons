@@ -1,5 +1,7 @@
 package lesson2;
 
+import utils.CustomUtils;
+
 public class Main2 {
     public static void main(String[] args) {
 //        1-dən 20-yə qədər olan bütün ədədləri çap edin. For ile
@@ -16,5 +18,10 @@ public class Main2 {
 
 //        1-dən 100-ə qədər olan ədədlərin kvadratları cəmini hesablayın
 //        Lesson2.mathPower();
+
+//        *İstifadəçidən n inputu alınsın və n! hesablansın
+//        System.out.println("Enter a number: ");
+//        int number = CustomUtils.inputNumInt();
+//        System.out.println(Lesson2.factorial(number));
     }
 }
