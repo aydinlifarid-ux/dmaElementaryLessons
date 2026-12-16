@@ -28,4 +28,26 @@ public class CustomUtils {
     public static char inputChar() {
         return scanner.next().charAt(0);
     }
+
+    public static String toString(String[] arr) {
+        String str = "(";
+        for (int i = 0; i < arr.length; i++) {
+            str += arr[i];
+            if (i < arr.length - 1) {
+                str += ",";
+            }
+        }
+        return str + ")";
+    }
+
+    public static String toString(int[] arr) {
+        String str = "(";
+        for (int i = 0; i < arr.length; i++) {
+            str += arr[i];
+            if (i < arr.length - 1) {
+                str += ",";
+            }
+        }
+        return str + ")";
+    }
 }
