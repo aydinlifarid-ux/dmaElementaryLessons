@@ -2,8 +2,6 @@ package lesson4;
 
 import utils.CustomUtils;
 
-import java.util.Arrays;
-
 public class Lesson4 {
 
     public static void ascendingArr() {

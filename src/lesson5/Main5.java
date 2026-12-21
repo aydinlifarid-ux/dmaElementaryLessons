@@ -2,8 +2,6 @@ package lesson5;
 
 import utils.CustomUtils;
 
-import java.util.Scanner;
-
 public class Main5 {
     public static void main(String[] args) {
 //        İki ədəd qəbul edib onların cəmini qaytaran add(a, b) metodu yazın.
@@ -45,5 +43,22 @@ public class Main5 {
 //        System.out.println("Enter second text: ");
 //        String text2 = CustomUtils.inputText();
 //        System.out.println(Lesson5.joinText(text1, text2));
+
+//        Anagram yoxlaması: İki söz verilib. Onların anagram olub-olmadığını yoxlayın. (Məsələn, "listen" və "silent" → true)
+//        System.out.println("Enter first text:");
+//        String text1 = CustomUtils.inputText();
+//        System.out.println("Enter second text:");
+//        String text2 = CustomUtils.inputText();
+//        System.out.println(Lesson5.isAnagram(text1, text2));
+
+//        Ən uzun söz: Boşluqlarla ayrılmış cümlədən ən uzun sözü tapın. (Məsələn, "Bu gün hava çox gözəldir" → "gözəldir")
+//        System.out.println("Enter the text :");
+//        System.out.println("Longest word is : \n" + Lesson5.longestWord(CustomUtils.inputText()));
+
+//        Simvolların tezliyi: Verilmiş sözdə hər simvolun neçə dəfə işləndiyini çap edin. (Məsələn, "banana" → b=1, a=3, n=2)
+//        System.out.println("Enter the text : ");
+//        String text = CustomUtils.inputText();
+//        System.out.println(Lesson5.symbolCount(text));
+
     }
 }
