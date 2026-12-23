@@ -1,0 +1,38 @@
+package lessonOnline.model;
+
+public class Vehicle {
+    private String brand;
+    private String model;
+    private String colour;
+    
+    public String getBrand() {
+        return brand;
+    }
+
+    public void setBrand(String brand) {
+        this.brand = brand;
+    }
+
+    public String getModel() {
+        return model;
+    }
+
+    public void setModel(String model) {
+        this.model = model;
+    }
+
+    public String getColour() {
+        return colour;
+    }
+
+    public void setColour(String colour) {
+        this.colour = colour;
+    }
+    
+    
+    public Vehicle(String brand, String model, String colour) {
+        this.brand = brand;
+        this.model = model;
+        this.colour = colour;
+    }
+}
