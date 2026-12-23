@@ -1,11 +1,10 @@
 package lessonOnline;
 
-import lessonOnline.service.CarService;
+import view.View;
 
-public class Main{
+public class Main {
     public static void main(String[] args) {
-        CarService carService = new CarService();
-        carService.create();
-        carService.getInfo();
+        View view = new View();
+        view.menu();
     }
 }
