@@ -1,6 +1,6 @@
 package lessonOnline;
 
-import view.View;
+import lessonOnline.view.View;
 
 public class Main {
     public static void main(String[] args) {

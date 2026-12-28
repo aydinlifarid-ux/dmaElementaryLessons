@@ -1,4 +1,4 @@
-package view;
+package lessonOnline.view;
 
 import lessonOnline.service.CarService;
 import utils.CustomUtils;
