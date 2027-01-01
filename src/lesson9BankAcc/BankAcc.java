@@ -1,7 +1,7 @@
 package lesson9BankAcc;
 
 public class BankAcc {
-    private String ownerName;
+    private final String ownerName;
     private final String accNumber;
     private double balance;
 
@@ -47,8 +47,8 @@ public class BankAcc {
     }
 
     public void showInfo() {
-        System.out.println("Owner name is : " + ownerName);
-        System.out.println("Account number is : " + accNumber);
-        System.out.println("Balance is : " + balance + "AZN");
+        System.out.println("Owner name is : " + getOwnerName());
+        System.out.println("Account number is : " + getAccNumber());
+        System.out.println("Balance is : " + getBalance() + "AZN");
     }
 }
